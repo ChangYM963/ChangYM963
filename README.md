@@ -1,7 +1,7 @@
 <a href="https://changym963.github.io/">
   <picture>
     <source type="image/webp" srcset="./assets/smart-journey.webp">
-    <img src="./assets/smart-journey.gif" width="960" height="240" alt="Yiming Chang — Large language models, deep learning, and interdisciplinary AI. Visit my personal website.">
+    <img src="./assets/smart-journey.gif" width="960" alt="Yiming Chang — Large language models, deep learning, and interdisciplinary AI. Visit my personal website.">
   </picture>
 </a>
 
